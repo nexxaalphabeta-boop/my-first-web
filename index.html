@@ -22,6 +22,23 @@
  <p>انا اسمي جنى ودا اول مشروع ليا</p>
  <h2>انا بحب البرمجه</h2>
  <p>نفسي ابقى مبرمجه طبيبه</p>
+<h2>💊 نصيحة طبية اليوم</h2>
+<p id="tip" style="font-size:20px; background:white; padding:15px; border-radius:15px;">دوسي على الزرار وشوفي نصيحتك</p>
+<button onclick="newTip()">نصيحة جديدة</button>
+
+<script>
+let tips = [
+"اشربي ميه كتير، جسمك محتاجها زي النبات بالظبط 💧",
+"نامي بدري، المخ بيرتاح وبيحفظ اللي ذاكرتيه 😴",
+"كلي فاكهة كل يوم، دي فيتامينات طبيعية 🍎",
+"متقعديش كتير على الموبايل، قومي اتحركي شوية 🏃‍♀️",
+"اغسلي ايدك قبل الأكل، دي أهم حاجة ضد الميكروبات 🧼"
+];
+function newTip() {
+  let random = Math.floor(Math.random() * tips.length);
+  document.getElementById("tip").innerText = tips[random];
+}
+</script>
  </body>
 <h1 style="font-size: 80px;">💖🩺💻</h1>
 مبرمجه المستقبل</p>
